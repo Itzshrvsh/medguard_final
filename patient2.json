@@ -1,0 +1,26 @@
+{
+    "patient_id": "PAT-IND-0042",
+    "demographics": {
+        "age": 58,
+        "sex": "female",
+        "weight_kg": 62,
+        "height_cm": 160
+    },
+    "medical_history": {
+        "conditions": [
+            "type_2_diabetes",
+            "hypertension",
+            "stage_2_ckd"
+        ],
+        "organ_risk_flags": {
+            "liver": "normal",
+            "kidney": "mild_impairment",
+            "heart": "hypertension"
+        }
+    },
+    "lifestyle_factors": {
+        "alcohol_use": "none",
+        "smoking": "no"
+    },
+    "notes": "No known drug allergies"
+}

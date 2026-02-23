@@ -1,0 +1,25 @@
+{
+    "patient_id": "PAT-IND-0001",
+    "demographics": {
+        "age": 52,
+        "sex": "male",
+        "weight_kg": 74,
+        "height_cm": 168
+    },
+    "medical_history": {
+        "conditions": [
+            "type_2_diabetes",
+            "mild_hypertension"
+        ],
+        "organ_risk_flags": {
+            "liver": "normal",
+            "kidney": "mild_impairment",
+            "heart": "normal"
+        }
+    },
+    "lifestyle_factors": {
+        "alcohol_use": "occasional",
+        "smoking": "no"
+    },
+    "notes": "No known drug allergies reported"
+}

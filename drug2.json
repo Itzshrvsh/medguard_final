@@ -1,0 +1,38 @@
+{
+    "prescription_id": "RX-2026-02-07-001-REV1",
+    "patient_id": "PAT-IND-0001",
+    "prescribed_on": "2026-02-07",
+    "drugs": [
+        {
+            "brand_name": "Paracetamol 500",
+            "dosage_form": "tablet",
+            "active_ingredients": [
+                {
+                    "chemical_name": "Paracetamol",
+                    "strength_per_unit_mg": 500
+                }
+            ],
+            "administration": {
+                "units_per_dose": 1,
+                "doses_per_day": 3,
+                "route": "oral"
+            }
+        },
+        {
+            "brand_name": "Voveran",
+            "dosage_form": "tablet",
+            "active_ingredients": [
+                {
+                    "chemical_name": "Diclofenac",
+                    "strength_per_unit_mg": 50
+                }
+            ],
+            "administration": {
+                "units_per_dose": 1,
+                "doses_per_day": 1,
+                "route": "oral",
+                "duration_days": 3
+            }
+        }
+    ]
+}

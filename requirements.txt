@@ -1,0 +1,18 @@
+certifi==2026.1.4
+charset-normalizer==3.4.4
+idna==3.11
+requests==2.32.5
+urllib3==2.6.3
+
+# FastAPI and web server
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
+pydantic>=2.0.0
+
+# PDF generation
+reportlab>=4.0.0
+pypdf>=5.0.0
+
+# Additional utilities
+python-multipart>=0.0.9
+

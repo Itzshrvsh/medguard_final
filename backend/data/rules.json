@@ -1,0 +1,52 @@
+{
+    "pharmacology": [
+        {
+            "id": "PHARM-001",
+            "rule": "Paracetamol causes hepatotoxicity by dose stacking, not GI bleeding",
+            "severity": "CRITICAL",
+            "source": "SYSTEM_IMMUTABLE"
+        },
+        {
+            "id": "PHARM-002",
+            "rule": "NSAIDs cause GI bleeding, renal injury, and BP destabilization",
+            "severity": "CRITICAL",
+            "source": "SYSTEM_IMMUTABLE"
+        }
+    ],
+    "contraindications": [
+        {
+            "id": "CONTRA-001",
+            "rule": "Mild renal impairment is a RELATIVE contraindication for NSAIDs",
+            "severity": "HIGH",
+            "source": "SYSTEM_IMMUTABLE"
+        },
+        {
+            "id": "CONTRA-002",
+            "rule": "Absolute contraindication for NSAIDs requires severe disease or Acute Kidney Injury (AKI)",
+            "severity": "CRITICAL",
+            "source": "SYSTEM_IMMUTABLE"
+        }
+    ],
+    "definitions": [
+        {
+            "id": "DEF-001",
+            "rule": "Therapeutic duplication is NOT a drug-drug interaction; it is a distinct category",
+            "severity": "HIGH",
+            "source": "SYSTEM_IMMUTABLE"
+        },
+        {
+            "id": "DEF-002",
+            "rule": "'Standard dose' does NOT imply 'safe for this patient' (context matters)",
+            "severity": "CRITICAL",
+            "source": "SYSTEM_IMMUTABLE"
+        }
+    ],
+    "constraints": [
+        {
+            "id": "CONST-001",
+            "rule": "Simulation must be QUALITATIVE unless validated numeric models exist",
+            "severity": "CRITICAL",
+            "source": "SYSTEM_IMMUTABLE"
+        }
+    ]
+}

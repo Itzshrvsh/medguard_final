@@ -1,0 +1,67 @@
+{
+    "prescription_id": "RX-2026-03-12-009",
+    "patient_id": "PAT-IND-0042",
+    "prescribed_on": "2026-03-12",
+    "drugs": [
+        {
+            "brand_name": "Calpol 500",
+            "dosage_form": "tablet",
+            "active_ingredients": [
+                {
+                    "chemical_name": "Paracetamol",
+                    "strength_per_unit_mg": 500
+                }
+            ],
+            "administration": {
+                "units_per_dose": 1,
+                "doses_per_day": 4,
+                "route": "oral"
+            }
+        },
+        {
+            "brand_name": "Dolo 650",
+            "dosage_form": "tablet",
+            "active_ingredients": [
+                {
+                    "chemical_name": "Paracetamol",
+                    "strength_per_unit_mg": 650
+                }
+            ],
+            "administration": {
+                "units_per_dose": 1,
+                "doses_per_day": 2,
+                "route": "oral"
+            }
+        },
+        {
+            "brand_name": "Voveran",
+            "dosage_form": "tablet",
+            "active_ingredients": [
+                {
+                    "chemical_name": "Diclofenac",
+                    "strength_per_unit_mg": 50
+                }
+            ],
+            "administration": {
+                "units_per_dose": 1,
+                "doses_per_day": 2,
+                "route": "oral"
+            }
+        },
+        {
+            "brand_name": "Brufen",
+            "dosage_form": "tablet",
+            "active_ingredients": [
+                {
+                    "chemical_name": "Ibuprofen",
+                    "strength_per_unit_mg": 400
+                }
+            ],
+            "administration": {
+                "units_per_dose": 1,
+                "doses_per_day": 3,
+                "route": "oral"
+            }
+        }
+    ]
+}
